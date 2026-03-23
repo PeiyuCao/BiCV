@@ -1,0 +1,85 @@
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 24px;
+  height: 52px;
+  background: var(--ink);
+  border-bottom: 2px solid var(--zh);
+  flex-shrink: 0;
+}
+
+.logo {
+  font-family: var(--font-en);
+  font-size: 20px;
+  color: #fff;
+  letter-spacing: 0.02em;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.zhLabel {
+  font-family: var(--font-zh);
+  font-size: 12px;
+  color: var(--zh);
+  letter-spacing: 0.1em;
+  font-weight: 600;
+}
+
+.hint {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #888;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #4caf50;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.spacer { flex: 1; }
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btnGhost,
+.btnPrimary {
+  font-size: 13px;
+  font-weight: 500;
+  padding: 6px 14px;
+  border-radius: var(--radius);
+  letter-spacing: 0.02em;
+  transition: all 0.15s;
+}
+
+.btnGhost {
+  background: transparent;
+  color: #aaa;
+  border: 1px solid #444;
+}
+.btnGhost:hover {
+  background: #2a2a2a;
+  color: #fff;
+  border-color: #666;
+}
+
+.btnPrimary {
+  background: var(--zh);
+  color: #fff;
+  border: 1px solid transparent;
+}
+.btnPrimary:hover {
+  background: #a93226;
+}

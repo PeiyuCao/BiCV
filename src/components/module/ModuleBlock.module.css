@@ -1,0 +1,114 @@
+.module {
+  background: var(--paper-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 10px;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow 0.2s, opacity 0.15s;
+}
+
+.dragging {
+  opacity: 0.4;
+  box-shadow: none;
+}
+
+.zh .header { border-left: 3px solid var(--zh); }
+.en .header { border-left: 3px solid var(--en); }
+
+/* ── header ── */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 10px 9px 10px;
+  background: var(--paper-warm);
+  border-bottom: 1px solid var(--border);
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+
+.dragHandle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 4px;
+  color: var(--ink-faint);
+  cursor: grab;
+  flex-shrink: 0;
+  transition: color 0.15s, background 0.15s;
+}
+.dragHandle:hover {
+  color: var(--ink-muted);
+  background: var(--border);
+}
+.dragHandle:active { cursor: grabbing; }
+
+.title {
+  flex: 1;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  transition: color 0.15s;
+}
+.title:focus { color: var(--ink); }
+
+/* ── header actions ── */
+.actions {
+  display: flex;
+  gap: 2px;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+.module:hover .actions { opacity: 1; }
+
+.iconBtn {
+  width: 26px;
+  height: 26px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  color: var(--ink-muted);
+  transition: background 0.15s, color 0.15s;
+}
+.iconBtn:hover { background: var(--border); color: var(--ink); }
+.remove:hover { background: var(--zh-soft); color: var(--zh); }
+
+/* ── entries area ── */
+.entries {
+  padding: 6px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-height: 8px;
+}
+
+/* ── add entry btn ── */
+.addEntryBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: calc(100% - 16px);
+  margin: 0 8px 8px;
+  padding: 6px;
+  border: 1px dashed var(--border);
+  border-radius: 4px;
+  font-size: 12px;
+  color: var(--ink-faint);
+  transition: all 0.15s;
+}
+.addZh:hover {
+  border-color: var(--zh);
+  color: var(--zh);
+  background: var(--zh-soft);
+}
+.addEn:hover {
+  border-color: var(--en);
+  color: var(--en);
+  background: var(--en-soft);
+}

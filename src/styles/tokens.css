@@ -1,0 +1,57 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --ink: #1a1614;
+  --ink-muted: #6b6460;
+  --ink-faint: #c0b8b4;
+  --paper: #f7f4f0;
+  --paper-warm: #ede9e3;
+  --paper-card: #fdfbf8;
+
+  --zh: #c0392b;
+  --zh-soft: #f5e6e4;
+  --en: #1a5276;
+  --en-soft: #e8eff7;
+
+  --border: #ddd8d2;
+  --radius: 6px;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.07);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.10);
+  --shadow-drag: 0 14px 36px rgba(0, 0, 0, 0.20);
+
+  --font-zh: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-en: 'Source Sans 3', 'Segoe UI', Arial, sans-serif;
+  --font-ui: 'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+}
+
+body {
+  font-family: var(--font-ui);
+  background: var(--paper);
+  color: var(--ink);
+  min-height: 100vh;
+}
+
+input, textarea, button {
+  font-family: inherit;
+}
+
+input, textarea {
+  border: none;
+  outline: none;
+  background: transparent;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }

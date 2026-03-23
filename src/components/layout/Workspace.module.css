@@ -1,0 +1,139 @@
+.workspace {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  flex: 1;
+  min-height: 0;
+}
+
+/* ── column ── */
+.col {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 52px);
+}
+
+.zh {
+  border-right: 1px solid var(--border);
+}
+
+/* ── sticky col header ── */
+.colHeader {
+  position: sticky;
+  top: 52px;
+  z-index: 80;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 9px 24px;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  background: var(--paper-warm);
+  border-bottom: 1px solid var(--border);
+}
+
+.zhHeader { color: var(--zh); }
+.enHeader { color: var(--en); }
+
+.colHeading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.colActions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.langBadge {
+  font-size: 10px;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 20px;
+}
+
+.zhHeader .langBadge {
+  background: var(--zh-soft);
+  color: var(--zh);
+}
+.enHeader .langBadge {
+  background: var(--en-soft);
+  color: var(--en);
+}
+
+.exportBtn {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 6px 10px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  background: transparent;
+  transition: background 0.15s, color 0.15s, opacity 0.15s;
+}
+
+.exportZh:hover {
+  background: var(--zh-soft);
+}
+
+.exportEn:hover {
+  background: var(--en-soft);
+}
+
+/* ── col body ── */
+.colBody {
+  padding: 16px 20px 60px;
+  flex: 1;
+}
+
+/* ── add module button ── */
+.addModuleBtn {
+  width: 100%;
+  padding: 10px;
+  margin-top: 4px;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  font-size: 13px;
+  color: var(--ink-faint);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.15s;
+}
+
+.addZh:hover {
+  border-color: var(--zh);
+  color: var(--zh);
+  background: var(--zh-soft);
+}
+.addEn:hover {
+  border-color: var(--en);
+  color: var(--en);
+  background: var(--en-soft);
+}
+
+@media (max-width: 900px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .zh {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .colHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .colActions {
+    width: 100%;
+  }
+}
